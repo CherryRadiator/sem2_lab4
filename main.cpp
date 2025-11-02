@@ -4,14 +4,8 @@
 #include <algorithm>
 #include <memory>
 
-// --- 1. ПРЕДВАРИТЕЛЬНОЕ ОБЪЯВЛЕНИЕ (Forward Declaration) ---
-// Объявляем класс Student, чтобы Course мог на него ссылаться.
-// Без этого компилятор не знает, что такое Student, когда видит его в Course.
 class Student;
-// -----------------------------------------------------------
 
-// --- КОМПОЗИЦИЯ: ЧАСТЬ (Syllabus) ---
-// Syllabus (Учебная программа) не может существовать без Course.
 class Syllabus
 {
 public:
