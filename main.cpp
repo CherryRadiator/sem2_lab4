@@ -50,9 +50,7 @@ public:
   std::vector<Student *> enrolledStudents;
 
   Course(const std::string &t, const std::string &d, int dur, const std::string &l, const std::string &sInfo)
-      : title(t), description(d), durationWeeks(dur), lecturer(l), syllabus(sInfo) // <-- Композиция (инициализация syllabus)
-  {
-  }
+      : title(t), description(d), durationWeeks(dur), lecturer(l), syllabus(sInfo) {}
 
   void enrollStudent(Student *student)
   {
@@ -204,9 +202,9 @@ int main()
   Student s2("Сидорова Мария", 1002);
   Student s3("Дмитриев Олег", 1003);
 
-  Course c1("ООП на C++", "Основы ООП", 8, "Проф. В.В. Долгов", "Включает классы, наследование, полиморфизм.");
-  Course c2("Алгоритмы", "Введение в структуры данных", 12, "А.А. Скляренко", "Сортировки и поиск.");
-  Course c3("Базы Данных", "Основы SQL", 10, "Проф. В.В. Долгов", "Реляционные и нереляционные БД.");
+  Course c1("ООП на C++", "Основы ООП", 8, "Проф. А.А. Алексеев", "Включает классы, наследование, полиморфизм.");
+  Course c2("Алгоритмы", "Введение в структуры данных", 12, "Б.Б. Борисенко", "Сортировки и поиск.");
+  Course c3("Базы Данных", "Основы SQL", 10, "Проф. А.А. Алексеев", "Реляционные и нереляционные БД.");
 
   c1.enrollStudent(&s1);
   c1.enrollStudent(&s2);
